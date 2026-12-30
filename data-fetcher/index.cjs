@@ -2,7 +2,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const CSV_FILE_PATH = path.join(__dirname, "..", "bundesschatz.csv");
-const apiUrl = "https://www.bundesschatz.at/customer-backend/api/public-products";
+const apiUrl = "https://www.bundesschatz.at/public-backend/api/public-products";
 
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 
